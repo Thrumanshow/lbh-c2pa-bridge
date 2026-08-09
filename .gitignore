@@ -1,0 +1,4 @@
+*.bak
+*.pyc
+__pycache__/
+.lbh_c2pa_bridge_secrets
