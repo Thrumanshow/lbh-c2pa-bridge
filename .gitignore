@@ -2,3 +2,14 @@
 *.pyc
 __pycache__/
 .lbh_c2pa_bridge_secrets
+
+# Artefactos de compilación Rust (pesados, específicos de plataforma ARM64/Android)
+lbh_c2pa_native/target/
+
+# Archivos de prueba locales (pueden contener datos personales)
+e.png
+cert-ejemplo-lbh.png
+guardia_nocturna.log
+
+# Módulo nativo compilado en la raíz (ya vive en src/core/)
+/lbh_c2pa_native.so
