@@ -1,0 +1,14 @@
+{
+  "ecosystem": "HormigasAIS",
+  "version": "1.0.0",
+  "trust_policy": "SOVEREIGN_NODE_LEDGER",
+  "trusted_nodes": [
+    {
+      "node_id": "Nodo A16-SanMiguel-SV",
+      "owner": "CLHQ",
+      "role": "Master_Protocol_Architect",
+      "public_key_ed25519": "0xc0efacb700000000000000000000000000000000000000000000000000000000",
+      "status": "active"
+    }
+  ]
+}
